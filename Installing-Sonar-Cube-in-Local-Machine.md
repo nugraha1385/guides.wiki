@@ -1,2 +1,2 @@
 Installing Sonarcube
-## Download sonarcube
+### Download sonarcube
