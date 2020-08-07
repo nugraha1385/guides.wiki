@@ -1,14 +1,12 @@
 Installing Sonarcube Server
 1. Download sonarcube
-
 Go to this link: https://www.sonarqube.org/downloads/ . Choose version 7 if you're using java 8, or version 8 if you're using java 11 or later
-2. Extract the file
-Extract the file in specific folder, example : F:\SonarQube
+2. Extract the file in specific folder, example : F:\SonarQube
 3. Go to the extracted folder, search for bin folder
 4. Inside bin folder, choose the os that match with yours. example windows-x86-64
 5. Double click the "StartSonar.bat"
 6. Open http://localhost:9000 to check if the sonarcube ui is showing the sonar dashboard
-7. Next we're going to install sonar scanner to analyze the project
+7. Next we're going to install sonar scanner to analyze the project 
 
 Installing Sonarcube Scanner
 Note: this step is required if you're plan to analyze non java project, example javascript project etc
